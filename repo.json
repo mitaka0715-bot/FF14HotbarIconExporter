@@ -1,0 +1,22 @@
+[
+  {
+    "Author": "General Headquarters",
+    "Name": "FF14 Hotbar Icon Exporter",
+    "InternalName": "FF14HotbarIconExporter",
+    "AssemblyVersion": "0.1.1.0",
+    "TestingAssemblyVersion": null,
+    "Description": "Exports FF14 hotbar, cross hotbar, action menu, macro, mount, minion, emote, item, and job icons as PNG files for FF14 PC Shortcut Pad.",
+    "Punchline": "Exports FF14 icons as PNG files for FF14 PC Shortcut Pad.",
+    "RepoUrl": "https://github.com/mitaka0715-bot/FF14HotbarIconExporter",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/mitaka0715-bot/FF14HotbarIconExporter/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/mitaka0715-bot/FF14HotbarIconExporter/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/mitaka0715-bot/FF14HotbarIconExporter/main/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/mitaka0715-bot/FF14HotbarIconExporter/main/icon.png",
+    "ImageUrls": null,
+    "LastUpdate": "1779998969"
+  }
+]

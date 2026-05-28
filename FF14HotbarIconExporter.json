@@ -1,0 +1,13 @@
+{
+  "Author": "General Headquarters",
+  "Name": "FF14 Hotbar Icon Exporter",
+  "Punchline": "Exports current FF14 hotbar icons as PNG files for FF14PcShortcutPad.",
+  "Description": "Exports hotbar, cross hotbar, action menu, macro, mount, minion, emote, item, and job icons to Documents\\FF14PcShortcutPad\\icons for use with FF14 PC Shortcut Pad.",
+  "ApplicableVersion": "any",
+  "IconUrl": "https://raw.githubusercontent.com/mitaka0715-bot/FF14HotbarIconExporter/main/icon.png",
+  "Tags": [
+    "hotbar",
+    "icon",
+    "export"
+  ]
+}
